@@ -1,0 +1,61 @@
+export const TRAVEL_STYLES = [
+  'Adventure',
+  'Luxury',
+  'Budget',
+  'Solo',
+  'Family',
+  'Backpacking',
+  'Road Trip',
+  'Cruise',
+  'Digital Nomad',
+  'Cultural',
+];
+
+export const TRAVEL_INTERESTS = [
+  'Photography',
+  'Food',
+  'Hiking',
+  'Beach',
+  'Museums',
+  'Nightlife',
+  'Wildlife',
+  'History',
+  'Architecture',
+  'Shopping',
+  'Water Sports',
+  'Mountains',
+  'Camping',
+  'Festivals',
+  'Local Culture',
+];
+
+export const ACTIVITY_TYPES = [
+  'Hiking',
+  'Food & Dining',
+  'Culture',
+  'Adventure',
+  'Sightseeing',
+  'Beach',
+  'Shopping',
+  'Nightlife',
+  'Wellness',
+  'Sports',
+];
+
+export const DESTINATIONS = [
+  'Paris, France',
+  'Tokyo, Japan',
+  'New York, USA',
+  'Dubai, UAE',
+  'Bali, Indonesia',
+  'London, UK',
+  'Rome, Italy',
+  'Barcelona, Spain',
+  'Bangkok, Thailand',
+  'Sydney, Australia',
+  'Iceland',
+  'Maldives',
+  'Santorini, Greece',
+  'Morocco',
+  'Peru',
+];
